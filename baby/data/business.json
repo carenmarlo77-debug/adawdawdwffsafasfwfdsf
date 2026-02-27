@@ -1,0 +1,58 @@
+{
+  "1245458599": {
+    "territory": 101,
+    "level": 101,
+    "lastCollect": 1772126316437,
+    "taxStart": 1772126316437,
+    "taxPaid": true,
+    "createdAt": 1772120356010
+  },
+  "8493792041": {
+    "territory": 66,
+    "level": 65,
+    "lastCollect": 1772196144696,
+    "taxStart": 1772196144696,
+    "taxPaid": true,
+    "createdAt": 1772110478559
+  },
+  "8254704309": {
+    "territory": 61,
+    "level": 61,
+    "lastCollect": 1772196143923,
+    "taxStart": 1772196139754,
+    "taxPaid": true,
+    "createdAt": 1772112057401
+  },
+  "6427443007": {
+    "territory": 13,
+    "level": 11,
+    "lastCollect": 1772126583447,
+    "taxStart": 1772126583447,
+    "taxPaid": true,
+    "createdAt": 1772114451106
+  },
+  "8480461957": {
+    "territory": 10,
+    "level": 10,
+    "lastCollect": 1772114909418,
+    "taxStart": 1772114909418,
+    "taxPaid": true,
+    "createdAt": 1772114803470
+  },
+  "7960431513": {
+    "territory": 64,
+    "level": 21,
+    "lastCollect": 1772115086639,
+    "taxStart": 1772115086639,
+    "taxPaid": true,
+    "createdAt": 1772114907765
+  },
+  "8564362810": {
+    "territory": 127,
+    "level": 127,
+    "lastCollect": 1772144146544,
+    "taxStart": 1772144146544,
+    "taxPaid": true,
+    "createdAt": 1772142807271
+  }
+}
